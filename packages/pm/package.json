@@ -1,7 +1,7 @@
 {
   "name": "@tiptap/pm",
   "description": "prosemirror wrapper package for tiptap",
-  "version": "2.2.0-rc.2",
+  "version": "2.2.0-rc.3",
   "homepage": "https://tiptap.dev",
   "keywords": [
     "tiptap",
@@ -151,24 +151,24 @@
     "directory": "packages/pm"
   },
   "scripts": {
-    "build": "npm run build:changeset && npm run build:collab && npm run build:commands && npm run build:dropcursor && npm run build:gapcursor && npm run build:history && npm run build:inputrules && npm run build:keymap && npm run build:markdown && npm run build:menu && npm run build:model && npm run build:schema-basic && npm run build:schema-list && npm run build:state && npm run build:tables && npm run build:trailing-node && npm run build:transform && npm run build:view",
-    "build:changeset": "tsup \"changeset/index.ts\" --out-dir changeset/dist",
-    "build:collab": "tsup \"collab/index.ts\" --out-dir collab/dist",
-    "build:commands": "tsup \"commands/index.ts\" --out-dir commands/dist",
-    "build:dropcursor": "tsup \"dropcursor/index.ts\" --out-dir dropcursor/dist",
-    "build:gapcursor": "tsup \"gapcursor/index.ts\" --out-dir gapcursor/dist",
-    "build:history": "tsup \"history/index.ts\" --out-dir history/dist",
-    "build:inputrules": "tsup \"inputrules/index.ts\" --out-dir inputrules/dist",
-    "build:keymap": "tsup \"keymap/index.ts\" --out-dir keymap/dist",
-    "build:markdown": "tsup \"markdown/index.ts\" --out-dir markdown/dist",
-    "build:menu": "tsup \"menu/index.ts\" --out-dir menu/dist",
-    "build:model": "tsup \"model/index.ts\" --out-dir model/dist",
-    "build:schema-basic": "tsup \"schema-basic/index.ts\" --out-dir schema-basic/dist",
-    "build:schema-list": "tsup \"schema-list/index.ts\" --out-dir schema-list/dist",
-    "build:state": "tsup \"state/index.ts\" --out-dir state/dist",
-    "build:tables": "tsup \"tables/index.ts\" --out-dir tables/dist",
-    "build:trailing-node": "tsup \"trailing-node/index.ts\" --out-dir trailing-node/dist",
-    "build:transform": "tsup \"transform/index.ts\" --out-dir transform/dist",
-    "build:view": "tsup \"view/index.ts\" --out-dir view/dist"
+    "build": "node init && npm run build:changeset && npm run build:collab && npm run build:commands && npm run build:dropcursor && npm run build:gapcursor && npm run build:history && npm run build:inputrules && npm run build:keymap && npm run build:markdown && npm run build:menu && npm run build:model && npm run build:schema-basic && npm run build:schema-list && npm run build:state && npm run build:tables && npm run build:trailing-node && npm run build:transform && npm run build:view",
+    "build:changeset": "node init && tsup \"changeset/index.ts\" --out-dir changeset/dist",
+    "build:collab": "node init && tsup \"collab/index.ts\" --out-dir collab/dist",
+    "build:commands": "node init && tsup \"commands/index.ts\" --out-dir commands/dist",
+    "build:dropcursor": "node init && tsup \"dropcursor/index.ts\" --out-dir dropcursor/dist",
+    "build:gapcursor": "node init && tsup \"gapcursor/index.ts\" --out-dir gapcursor/dist",
+    "build:history": "node init && tsup \"history/index.ts\" --out-dir history/dist",
+    "build:inputrules": "node init && tsup \"inputrules/index.ts\" --out-dir inputrules/dist",
+    "build:keymap": "node init && tsup \"keymap/index.ts\" --out-dir keymap/dist",
+    "build:markdown": "node init && tsup \"markdown/index.ts\" --out-dir markdown/dist",
+    "build:menu": "node init && tsup \"menu/index.ts\" --out-dir menu/dist",
+    "build:model": "node init && tsup \"model/index.ts\" --out-dir model/dist",
+    "build:schema-basic": "node init && tsup \"schema-basic/index.ts\" --out-dir schema-basic/dist",
+    "build:schema-list": "node init && tsup \"schema-list/index.ts\" --out-dir schema-list/dist",
+    "build:state": "node init && tsup \"state/index.ts\" --out-dir state/dist",
+    "build:tables": "node init && tsup \"tables/index.ts\" --out-dir tables/dist",
+    "build:trailing-node": "node init && tsup \"trailing-node/index.ts\" --out-dir trailing-node/dist",
+    "build:transform": "node init && tsup \"transform/index.ts\" --out-dir transform/dist",
+    "build:view": "node init && tsup \"view/index.ts\" --out-dir view/dist"
   }
 }
